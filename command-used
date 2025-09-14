@@ -1,0 +1,3 @@
+npm create vite@latest frontend -- --template react
+docker compose build --no-cache
+docker compose up
